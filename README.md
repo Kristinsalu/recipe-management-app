@@ -1,3 +1,5 @@
+Group Project: This project was developed collaboratively as part of a university course at Tallinn University of Technology. I was primarly responsible for backend.
+
 A full-stack web application designed for organizing and discovering recipes based on user-specific criteria.
 
 Key Features:
